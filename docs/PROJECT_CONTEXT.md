@@ -27,7 +27,7 @@ Phase 0 (Project Foundation):
 - [x] Tailwind CSS configured
 - [x] ESLint passing
 - [x] Git + GitHub setup
-- [ ] Server `.env.example` and client `.env.example`
+- [x] Server `.env.example` and client `.env.example`
 
 ## 5. Next Steps
 1. Finish Phase 0 (`.env.example` files)
